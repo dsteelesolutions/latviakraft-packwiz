@@ -1,0 +1,13 @@
+name = "pmmo_farmers_compat-2.1.0"
+filename = "pmmo_farmers_compat-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kKiocPqN/versions/Id8AyFOC/pmmo_farmers_compat-2.1.0.jar"
+hash-format = "sha512"
+hash = "204a2299822cb4274fd5295e73159478ba521de092c18f428a480fe364de70593506f886eb1191ac00c41cc29c5e5cd9a6c49b9b8932762a341060d2bb20d422"
+
+[update]
+[update.modrinth]
+mod-id = "kKiocPqN"
+version = "Id8AyFOC"

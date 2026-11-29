@@ -65,6 +65,11 @@ hash = "e3173aaa4e9078ad7ace2b9ef43ce15ce9919c0b566d8830cea87264f92b3a6a"
 metafile = true
 
 [[files]]
+file = "mods/controlling-forge-1-20-1-12-0-2.pw.toml"
+hash = "b5eb48447611380446168a851641171b2d3bb3a84e7d7231f3201a61346da557"
+metafile = true
+
+[[files]]
 file = "mods/corpsebound.pw.toml"
 hash = "0da2497f161addcc20a260b708e74a2545e4aaf8357cb610d70048d9f9c109d3"
 metafile = true
@@ -102,6 +107,11 @@ metafile = true
 [[files]]
 file = "mods/easy-npc-forge-1-20-1-7-19-0.pw.toml"
 hash = "7fa4d20f961572c951d0b9f5fd084f9615cd135e72e4620996c112d97efe8efd"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu-forge-3-11-0-mc-1-20-1.pw.toml"
+hash = "71ed6b0e394fc06f4b5b507aaab9283f7d523441bf485a6a2ad901b560492a36"
 metafile = true
 
 [[files]]
@@ -209,6 +219,11 @@ file = "mods/killstreak-1.1.4.jar"
 hash = "98c34b7c702278f8669d180d2a181a7a5e7f8e0d775a80bbf3d79792a3b169b8"
 
 [[files]]
+file = "mods/konkrete-forge-1-8-0-mc-1-20-1-20-1.pw.toml"
+hash = "5a3da63b5b903edd08c0f418c5fd5d2aa98fc7db8e089b67b52842bf764f61ef"
+metafile = true
+
+[[files]]
 file = "mods/kotlinforforge-4-12-0-all.pw.toml"
 hash = "afaa9aa53a64e0eee95e2d3d7aa6c3a44b9fb9531c9eea6a6b2de273cb7d040e"
 metafile = true
@@ -259,6 +274,11 @@ hash = "efa48debdef82668dfbbc5b977340d1caf4a7f9e4f8ba5ff35f01371b303015f"
 metafile = true
 
 [[files]]
+file = "mods/melody-forge-1-0-3-mc-1-20-1-1-20-4.pw.toml"
+hash = "38fd0a7a2c6619da484c69b81ff98b262fc5357a101a5fb326e554a67aa8e23a"
+metafile = true
+
+[[files]]
 file = "mods/mob-text-bubbles.pw.toml"
 hash = "e06ea572efc82104cc757d33ce3e563698873e814177fe7f8ee06a3ed6a676a8"
 metafile = true
@@ -286,6 +306,21 @@ metafile = true
 [[files]]
 file = "mods/player-animation-lib-forge-1-0-2-rc1-1-20.pw.toml"
 hash = "acd1ab294ead7b3c7f3e8cce9bc6b2fb0924aa5a87f2002b6f64565046106f5d"
+metafile = true
+
+[[files]]
+file = "mods/pmmo-1-20-1-1-7-43.pw.toml"
+hash = "381a89f349e8deb050a189962a830f892e0d9a3a73bffc12a491d3d9328fdf30"
+metafile = true
+
+[[files]]
+file = "mods/pmmo-farmers-compat-2-1-0.pw.toml"
+hash = "0ea41b6fa34d14981f9d2257ab90745ad494ab9a8558d924a7fba9813fd44c23"
+metafile = true
+
+[[files]]
+file = "mods/pmmo-spellbooks-compat-1-20-1-1-0-8.pw.toml"
+hash = "af80b757f2c3f73c43a578a00bf13c55994369ee2b0951ca7733ba463c31a7c1"
 metafile = true
 
 [[files]]
@@ -321,6 +356,11 @@ metafile = true
 [[files]]
 file = "mods/sdmshop-forge-1-20-1-7-2-2.pw.toml"
 hash = "763bef9f45148f43c96449796873597d7d7c2f06e7066f64c5fa7154f26337ef"
+metafile = true
+
+[[files]]
+file = "mods/searchables-forge-1-20-1-1-0-3.pw.toml"
+hash = "b54f94b0e13cc339ed0fd46f52722448e3fb73e35718d067f24b7164e40fb2e4"
 metafile = true
 
 [[files]]
