@@ -20,6 +20,16 @@ hash = "0613fde3be19d70eaa4b6e0f1ef1b9882c418fcde113ff3e016f693e436806f9"
 metafile = true
 
 [[files]]
+file = "mods/arcadia-lib-forge-1-20-1-2-1-1.pw.toml"
+hash = "e706c90ac61eec88ac2feb6292e696246ebcd12e12adcacb4b3740ede9ab4a55"
+metafile = true
+
+[[files]]
+file = "mods/arcadia-spawn-dimension.pw.toml"
+hash = "d11844ab3a645a6f32cf10f376c3e547ca5d73dfe473538f075f6d6d5c9db63b"
+metafile = true
+
+[[files]]
 file = "mods/architectury-9-2-14-forge.pw.toml"
 hash = "20455c2e2d030c944db7516c1ea32bbdf5a6e0ee0bf5c2e8aeb3865181a7eece"
 metafile = true

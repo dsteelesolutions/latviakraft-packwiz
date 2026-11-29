@@ -1,0 +1,13 @@
+name = "arcadia-lib-forge-1.20.1-2.1.1"
+filename = "arcadia-lib-forge-1.20.1-2.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ig2OziLX/versions/bzRGCyzz/arcadia-lib-forge-1.20.1-2.1.1.jar"
+hash-format = "sha512"
+hash = "4c5aedd86d6cd2feaba8a37dd2dff3d402f1363f7c50e82f071c39a1701faf39840501358f0264147ccd699fabe407223ae9a73534956189c5444b5d436b64c3"
+
+[update]
+[update.modrinth]
+mod-id = "ig2OziLX"
+version = "bzRGCyzz"

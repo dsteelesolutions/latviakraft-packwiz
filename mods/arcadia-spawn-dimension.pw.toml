@@ -1,0 +1,13 @@
+name = "Arcadia Spawn Dimension"
+filename = "arcadia-spawn-forge-1.20.1-2.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d052a2c061f5ed90c24d0e8fb8c3f727c9742765"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9663787
+project-id = 1427222
