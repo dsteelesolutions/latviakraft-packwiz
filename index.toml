@@ -25,11 +25,6 @@ hash = "20455c2e2d030c944db7516c1ea32bbdf5a6e0ee0bf5c2e8aeb3865181a7eece"
 metafile = true
 
 [[files]]
-file = "mods/ballistix-1-20-1-1-1-1.pw.toml"
-hash = "dbf859199db87574c63a3fa13afb93976638a02ae6e0680892896f0f936ea423"
-metafile = true
-
-[[files]]
 file = "mods/balm.pw.toml"
 hash = "cc17fd6e85be435f0141ff78ce81233e0645414f6ec5bc1db112a26a79204822"
 metafile = true
@@ -37,11 +32,6 @@ metafile = true
 [[files]]
 file = "mods/big-lost-city-1-0-1-forge-1-20-1.pw.toml"
 hash = "93578e5718db751c0988eca8651c567150bdd8665e8df2cee82e0e0f459346df"
-metafile = true
-
-[[files]]
-file = "mods/bookshelf-forge-1-20-1-20-2-15.pw.toml"
-hash = "aec312434f224bc89ffa1cd95b221dc7aaf5e785c59f227cf289bfc366f556c9"
 metafile = true
 
 [[files]]
@@ -180,11 +170,6 @@ hash = "531f0eff1e02debcb5b6daebd9d92a71d43cc91328e87428a68f23334a6d427a"
 metafile = true
 
 [[files]]
-file = "mods/iceberg-1-20-1-forge-1-1-25.pw.toml"
-hash = "bbc1a935b7de5fe9847456ebea340c69f21af9756c708b9a2408ad7160fb57f5"
-metafile = true
-
-[[files]]
 file = "mods/immersive-aircraft-1-5-0-1-20-1-forge.pw.toml"
 hash = "f3da6ceb14624858f3e7d04139d21ccd79a9a8a2c213a3d0591e5f9b4ed25051"
 metafile = true
@@ -284,16 +269,6 @@ hash = "c154eca8ba184b6b1366a074cf07c30c9ae58bf22d6bcd8ad7ddbcb90a1f5e41"
 metafile = true
 
 [[files]]
-file = "mods/patchouli-1-20-1-85-forge.pw.toml"
-hash = "ca343e7771c2953593edb530a008c587446f87a17c0eddd4b59c3facc56f8e45"
-metafile = true
-
-[[files]]
-file = "mods/pillagers-gun.pw.toml"
-hash = "1e9aed53fd55908a255aff1434fdf7cb389b7ca8c82942d8974999765be18e32"
-metafile = true
-
-[[files]]
 file = "mods/placebo-1-20-1-8-6-3.pw.toml"
 hash = "309ab66c0e975eeee3394443561f99c8f0f9b64d141957e0e62c1d0d700b60f5"
 metafile = true
@@ -304,11 +279,6 @@ hash = "acd1ab294ead7b3c7f3e8cce9bc6b2fb0924aa5a87f2002b6f64565046106f5d"
 metafile = true
 
 [[files]]
-file = "mods/puzzleslib-v8-1-36-1-20-1-forge.pw.toml"
-hash = "2393024593e22d1e169c8776f3d2ad00cc7c5623c1b2e8ebfd40c6f8487c8f8c"
-metafile = true
-
-[[files]]
 file = "mods/radium-mc1-20-1-0-12-4-git-26c9d8e.pw.toml"
 hash = "5f148e502afc0269dda45042b6e1ec47723a7ef22bb1d4506510eb72bee74bf9"
 metafile = true
@@ -316,11 +286,6 @@ metafile = true
 [[files]]
 file = "mods/raritycore-1201-14-4.pw.toml"
 hash = "81dbc15c4d56afc7d0046e6c8b059dde5a1ba9a9f63ab882421137675ca02853"
-metafile = true
-
-[[files]]
-file = "mods/resourcefullib-forge-1-20-1-2-1-29.pw.toml"
-hash = "c8cd95ca648c4beeb091e33aae9e82a46a9ce94228b5b41a359ce059ba84b106"
 metafile = true
 
 [[files]]
@@ -361,11 +326,6 @@ metafile = true
 [[files]]
 file = "mods/smallships-forge-1-20-1-2-0-0-b1-4.pw.toml"
 hash = "f7cd29d0d61f4e30148afa31577553246fd958bedc84a05a63ba9a9535b73df3"
-metafile = true
-
-[[files]]
-file = "mods/smartbrainlib.pw.toml"
-hash = "8d3e9ef52ac3b65fb976629b55652ca30f9ad8b7ff37925c3111ae78386e1a97"
 metafile = true
 
 [[files]]
@@ -417,11 +377,6 @@ metafile = true
 [[files]]
 file = "mods/trajans-tanks.pw.toml"
 hash = "add125a440bf274d35d4d68ae64c1f873dc4e572ddc832dcfaed6a6db58dbf2f"
-metafile = true
-
-[[files]]
-file = "mods/voltaic-1-20-1-1-0-13.pw.toml"
-hash = "62c3e039923334b5037ef1290391f31005007c3a1f2cd9b29a7dc1a96b4fa473"
 metafile = true
 
 [[files]]
