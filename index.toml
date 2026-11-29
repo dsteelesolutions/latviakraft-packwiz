@@ -210,16 +210,6 @@ hash = "de2d71893a762fcc572385304a32fa6c2bf057b428b035fee0264edcd1429792"
 metafile = true
 
 [[files]]
-file = "mods/jei-1-20-1-forge-15-74-0-232.pw.toml"
-hash = "bc1948dda1215898ea63702721e8060e934d3ee45f89d0873dc08fcd6f744106"
-metafile = true
-
-[[files]]
-file = "mods/journeymap-forge-1-20-1-6-0-7.pw.toml"
-hash = "67980289777475d051af530d7b35a32da588ff8965122baeaac8593b9e322e42"
-metafile = true
-
-[[files]]
 file = "mods/killstreak-1.1.4.jar"
 hash = "98c34b7c702278f8669d180d2a181a7a5e7f8e0d775a80bbf3d79792a3b169b8"
 
@@ -271,11 +261,6 @@ metafile = true
 [[files]]
 file = "mods/mcore-1-20-1-1-0-3-0.pw.toml"
 hash = "efa48debdef82668dfbbc5b977340d1caf4a7f9e4f8ba5ff35f01371b303015f"
-metafile = true
-
-[[files]]
-file = "mods/mezz-config-1-20-1-forge-0-6-10.pw.toml"
-hash = "3794df953069bcc5f4b96406845e53aac6a2c585b3c315e7a0c4fb330d08361b"
 metafile = true
 
 [[files]]
@@ -393,11 +378,6 @@ hash = "e4132ca7fb2b1d5f8616fec0b1d0cad835141e2cfdc2bdb06dd90e65ecbca947"
 metafile = true
 
 [[files]]
-file = "mods/tacz-hostiles.pw.toml"
-hash = "21ebe7a9d651d72dc3942e602219785427b2b197482001dd317f07e07d11c706"
-metafile = true
-
-[[files]]
 file = "mods/tacz-tweaks-2-14-2-all.pw.toml"
 hash = "bf799bcbd53555e115a62ccacc99f7f6adcc6fbd9949c101210d5779ebcd0586"
 metafile = true
@@ -409,11 +389,6 @@ hash = "95497dc48414b6432a8b8fcef4c7a13c8c951ad690614bb84223f863829ca9a4"
 [[files]]
 file = "mods/taczaddon-1-1-8-2-fix-forge-1-20-1.pw.toml"
 hash = "1c0c6fbffda0c343e6b2f68007546dca9ab7b838d4a63826d0506a2554d18011"
-metafile = true
-
-[[files]]
-file = "mods/tacznpcs-2-1-0-1-20-1.pw.toml"
-hash = "65443091683cfcaf246718474622bef0eed9e05c93ef4b9a72e324a8c900bdcf"
 metafile = true
 
 [[files]]
@@ -442,11 +417,6 @@ metafile = true
 [[files]]
 file = "mods/trajans-tanks.pw.toml"
 hash = "add125a440bf274d35d4d68ae64c1f873dc4e572ddc832dcfaed6a6db58dbf2f"
-metafile = true
-
-[[files]]
-file = "mods/vaskars-remains.pw.toml"
-hash = "6aafba23c81b17aa4b8d90b53636d4597f5845d3d205f3d454e21a58f0acd2c0"
 metafile = true
 
 [[files]]
