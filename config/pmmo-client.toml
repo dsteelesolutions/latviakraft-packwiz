@@ -1,0 +1,24 @@
+# Project MMO 1.7.43 client HUD — staged 2026-12-03 for the packwiz client pack (NOT pushed yet).
+# Offsets are a fraction of the screen (0..1). Defaults put the Gain List at X=0.45 (almost centered,
+# which covers the player model). Skill List stays top-left; Gain List is moved to the top-right.
+# There is no scale/shrink key in this version.
+
+[Client]
+	# how far right from the top left corner the skill list should be
+	"Skill List Xoffset" = 0.01
+	# how far down from the top left corner the skill list should be
+	"Skill List Yoffset" = 0.02
+	# Should the skill list be displayed
+	"Display Skill List" = true
+	# how far right from the bottom left corner the vein guage sholud be
+	"Vein Gauge Xoffset" = 0.01
+	# how far up from the bottm left corner the vein guage should be
+	"Vein Gauge Yoffset" = 0.95
+	# Should the vein charge data be displayed
+	"Display Vein Gauge" = true
+	# how far offset from center the gain list should be (default 0.45 covers the body)
+	"Gain List Xoffset" = 0.78
+	# how far down from the top left corner the gain list should be
+	"Gain List Yoffset" = 0.02
+	# Should the Gain list be displayed
+	"Display Gain List" = true
