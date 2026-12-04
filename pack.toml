@@ -1,12 +1,12 @@
 name = "LatviaKraft"
 author = "Steele Solutions"
-version = "20261204a"
+version = "20261204b"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "cbef1762a42f229da7fa9a72e5b86d1cf034f1e6660551a22d23360a34b9652a"
+hash = "a24b67ae9b88dd362aa8c89375d76bc461a1ed8bb8f11acc345b3cdd10978e11"
 
 [versions]
 forge = "47.4.23"
