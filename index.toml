@@ -5,6 +5,10 @@ file = "config/cruor-client.toml"
 hash = "5674179c316eb03cf79efc5174de4036c932b826fb950f14f9d4e5eff55dd2a3"
 
 [[files]]
+file = "config/hundredyearswar/client_data/entity_skin_packs_client.json5"
+hash = "bad1e5ce8487102f62745d4082e31215daa8409f3042bb3117ae5cf24d93b713"
+
+[[files]]
 file = "config/pmmo-client.toml"
 hash = "b1f3b59235122dc43339f5caa23493afe37b64af845c73bf03e633ca1a79bfcf"
 
@@ -45,6 +49,11 @@ metafile = true
 [[files]]
 file = "mods/balm.pw.toml"
 hash = "cc17fd6e85be435f0141ff78ce81233e0645414f6ec5bc1db112a26a79204822"
+metafile = true
+
+[[files]]
+file = "mods/bettercombat-forge-1-9-0-1-20-1.pw.toml"
+hash = "52b4f29eb4a4392ef085617292842dc9fc84d86c318da5ce470b24eab77f6bdc"
 metafile = true
 
 [[files]]
@@ -309,6 +318,11 @@ metafile = true
 [[files]]
 file = "mods/nomindlessshooting-2-3-0-1-20-1.pw.toml"
 hash = "c154eca8ba184b6b1366a074cf07c30c9ae58bf22d6bcd8ad7ddbcb90a1f5e41"
+metafile = true
+
+[[files]]
+file = "mods/parcool-1-20-1-3-4-3-3.pw.toml"
+hash = "aaa90aea9c0bbbf3f0e9e3e182046b9eb6a8d40c6f8fb70ffa5457a02a1b165b"
 metafile = true
 
 [[files]]
