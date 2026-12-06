@@ -10,7 +10,7 @@ hash = "bad1e5ce8487102f62745d4082e31215daa8409f3042bb3117ae5cf24d93b713"
 
 [[files]]
 file = "config/pmmo-client.toml"
-hash = "b1f3b59235122dc43339f5caa23493afe37b64af845c73bf03e633ca1a79bfcf"
+hash = "e19aa39ad318c1598dd4bd7c2cf4c97a94aee3234003c028b46497d716a7c62e"
 
 [[files]]
 file = "config/savaru_inv/rules.json"
@@ -171,11 +171,6 @@ hash = "5a297168f040825abbb38ead887a5ef999c544b67c65f0240c028860274278d6"
 metafile = true
 
 [[files]]
-file = "mods/firstperson-forge-2-7-3-mc1-20-1.pw.toml"
-hash = "7dc500b342bbce282f86ee014aa470e3ca2f0e449eb638452fcbb2e0cc3445bc"
-metafile = true
-
-[[files]]
 file = "mods/framework.pw.toml"
 hash = "9e2175476f720e0b2d21b28e91873cecf5555648e2137310e1b7cf98f6b98ab8"
 metafile = true
@@ -296,7 +291,7 @@ metafile = true
 
 [[files]]
 file = "mods/lk_tarkov-0.2.0.jar"
-hash = "02d6c3c3381c60e6509acae14e450aa814832f2bd6b72d93c73c964c56b78c91"
+hash = "243cf5896714be59dc457cfe03750b236aa4f06e9c9be1695e1395445cbf7324"
 
 [[files]]
 file = "mods/lostcities-1-20-7-5-7.pw.toml"
@@ -351,11 +346,6 @@ metafile = true
 [[files]]
 file = "mods/nomindlessshooting-2-3-0-1-20-1.pw.toml"
 hash = "c154eca8ba184b6b1366a074cf07c30c9ae58bf22d6bcd8ad7ddbcb90a1f5e41"
-metafile = true
-
-[[files]]
-file = "mods/notenoughanimations-forge-1-12-7-mc1-20-1.pw.toml"
-hash = "085a5a32a150f1e8752a88be127f247d153bc8dc4c4d16111ce00c72859af65f"
 metafile = true
 
 [[files]]
