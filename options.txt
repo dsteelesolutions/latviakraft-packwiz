@@ -1,1 +1,14 @@
-key_key.corpsebound.open_loot:key.keyboard.b
+key_key.inventory:key.keyboard.tab
+key_key.sneak:key.keyboard.c
+key_key.sprint:key.keyboard.left.shift
+key_key.corpsebound.open_loot:key.keyboard.f
+key_key.tacz.interact.desc:key.keyboard.f
+key_key.tacz.reload.desc:key.keyboard.r
+key_key.tacz.fire_select.desc:key.keyboard.b
+key_key.tacz.melee.desc:key.keyboard.v
+key_key.tacz.crawl.desc:key.keyboard.x
+key_key.parcool.Crawl:key.keyboard.x
+key_key.savaru_inv.swap_wh:key.keyboard.j
+key_key.lk_tarkov.health:key.keyboard.u
+key_key.curios.open.desc:key.keyboard.g
+resourcePacks:["vanilla","mod_resources","file/Default-Dark-Mode-1.20-2023.7.0.zip"]
