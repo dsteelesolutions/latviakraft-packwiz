@@ -131,6 +131,11 @@ hash = "7fa4d20f961572c951d0b9f5fd084f9615cd135e72e4620996c112d97efe8efd"
 metafile = true
 
 [[files]]
+file = "mods/embeddium-0-3-31-mc1-20-1.pw.toml"
+hash = "f208a651b451bed8ddc309b5751f4200daa6c1ea3122248edfccc8c63ac4971b"
+metafile = true
+
+[[files]]
 file = "mods/enhancedvisuals-forge-v1-8-35-mc1-20-1.pw.toml"
 hash = "7375ec42cd0aa3971bf6563638a71480de61996fa1cced12d1e67db27698dfd6"
 metafile = true
@@ -356,6 +361,11 @@ metafile = true
 [[files]]
 file = "mods/notenoughanimations-forge-1-12-7-mc1-20-1.pw.toml"
 hash = "085a5a32a150f1e8752a88be127f247d153bc8dc4c4d16111ce00c72859af65f"
+metafile = true
+
+[[files]]
+file = "mods/oculus-mc1-20-1-1-8-0.pw.toml"
+hash = "6db6e0d28c68d0467e9ace86d6814a0c2af2ec8234c45732a702933c0d5700d2"
 metafile = true
 
 [[files]]
