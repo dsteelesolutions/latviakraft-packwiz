@@ -14,7 +14,7 @@ hash = "e19aa39ad318c1598dd4bd7c2cf4c97a94aee3234003c028b46497d716a7c62e"
 
 [[files]]
 file = "config/savaru_inv/rules.json"
-hash = "b5b127627078503111599dbeac80464e755cd4ef63ae9b534b88df395686c2ef"
+hash = "8f0dab070da784a139190be90913bb4a9dbbe0ba8c2783e924b8ac6207e8f254"
 
 [[files]]
 file = "mods/K-Turrets-3.0.48-1.20.1.jar"
