@@ -136,11 +136,6 @@ hash = "f208a651b451bed8ddc309b5751f4200daa6c1ea3122248edfccc8c63ac4971b"
 metafile = true
 
 [[files]]
-file = "mods/enhancedvisuals-forge-v1-8-35-mc1-20-1.pw.toml"
-hash = "7375ec42cd0aa3971bf6563638a71480de61996fa1cced12d1e67db27698dfd6"
-metafile = true
-
-[[files]]
 file = "mods/entityculling-forge-1-12-2-mc1-20-1.pw.toml"
 hash = "3486968e55aa33e1354fd57c48076bebcb59f21c6fcb531407390568b4ded8cf"
 metafile = true
@@ -301,7 +296,7 @@ metafile = true
 
 [[files]]
 file = "mods/lk_tarkov-0.2.0.jar"
-hash = "ee5df435e902c255394ed126c308157ad80d8bc663a67c5f55411018fd89cd3c"
+hash = "02d6c3c3381c60e6509acae14e450aa814832f2bd6b72d93c73c964c56b78c91"
 
 [[files]]
 file = "mods/lostcities-1-20-7-5-7.pw.toml"
@@ -536,7 +531,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "2e7ba0d37f799cb8c8d554fe129a6d736522142b7673dcbf8f2d341c4be26967"
+hash = "5bae723075e2cdf0790f95272dbc1d323ad64a261df9cbc69ccb09fe62a4f5b7"
 preserve = true
 
 [[files]]
