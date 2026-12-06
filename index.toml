@@ -291,7 +291,7 @@ metafile = true
 
 [[files]]
 file = "mods/lk_tarkov-0.2.0.jar"
-hash = "243cf5896714be59dc457cfe03750b236aa4f06e9c9be1695e1395445cbf7324"
+hash = "021fff2b995af51729a5d42713c7a43ce81f498e9cd4ed884f2496c2cdbd30ea"
 
 [[files]]
 file = "mods/lostcities-1-20-7-5-7.pw.toml"
@@ -521,7 +521,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "5bae723075e2cdf0790f95272dbc1d323ad64a261df9cbc69ccb09fe62a4f5b7"
+hash = "1b8716c5d79de0229d55b451495e4b6f3bc1c37b6ea4e66b43a3d661489ee3bd"
 preserve = true
 
 [[files]]
