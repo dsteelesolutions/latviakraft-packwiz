@@ -539,3 +539,243 @@ hash = "511bc53328a1ec3a0405a15833286562762879b972f4d501b87628374381748f"
 [[files]]
 file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/screens/output-onlinepngtools.png"
 hash = "3f8cbfcf66b4847ea6be98e0bb3dedc8dbff0652eb46e35590c4fc0e3039eef8"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/00buck_box_co.png"
+hash = "718f7062a72c79259af91b9250e6091654f1eebc2975dfb0fdc80998b4dab390"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/308win_box_co.png"
+hash = "799f1502e27c6213450d9d59595c27646745b2eb98fef388b20a959084864f04"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/545x39box_co.png"
+hash = "a5918a7b507c223365f29f5c433c3fc616705b33bd103a329fa24e3f494b9049"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/556_20roundbox_co.png"
+hash = "6248a71d3c6d3a5f874870873fdff6117e19badcaa025d5a7dc0374255c13426"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/762x39_box_co.png"
+hash = "1b3928eaefd3a1c67e5aab33b7b5e31b12dbb78ed21b21951faa2a89d6e30630"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/9mm_25roundbox_co.png"
+hash = "009a53dfe3837cb14e93cbfe3cc0cfcdd52f1e6e3e25d46ad3c9007d11939a7a"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/bai_shi_ke_le_.png"
+hash = "6a9430625ddb99a18435119e63f53c4752f2e78960f152d30aeac61dcea55d99"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/bitcoin.png"
+hash = "b8184cd51c3414d236d0bbb57af37e8e3fa6ee7697ca008e2cadf31e02384f40"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/canned_peaches_co.png"
+hash = "f9ba5336aaca7d151ce6d5d3d63a09b413fd1e0675c6f5e32d41c7c09870b46e"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/cpu.png"
+hash = "f2db505ecb9665b6bbe8d86c5c7c5b8d12d8a601105316aaf9a4e85288a64ef0"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/egg.png"
+hash = "3bd240e6c586fab8deefb870850c1ec44d7cc80f2af5a22e2118cb7e1e430f48"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/eslamp.png"
+hash = "4ac2ea9ab541353273756541a29cf02a089eebf073273c9b3fa493eff107bb7c"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/gphonex.png"
+hash = "3eccc871e5512b25c70e5432c375519f71425002bd7cac8c360f0aa92dbf5c67"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/grizzlyfirstaidkit_co.png"
+hash = "3283db63d822e4a6aa423e90d1b9da650c66ba5a6c2375ae70540ababdf27279"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/hdd.png"
+hash = "8f43ed3e6dc7749a4ab421bce7c0e762a8b7dc83d3beaab6179e7f877374722b"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/ibuprofen_bottle_co.png"
+hash = "bcf5b204187e46afb81b28ce78b8b8ad5e576f3084a2546bea5f5f6756a8bd4c"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/laptop.png"
+hash = "61928368808d78f081789496757dbff14bea716f659cbbdf807e7f51fa360664"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/lucky.png"
+hash = "f7b385594d64e8175c2d029d6062e593a1623c2bf3043c2914d81046c6ecb703"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/m20.png"
+hash = "214a4bf417cbe1c731423d1368f0e4af1d0d5aa2dfb28dfb5bf4327d9dc05d8d"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/marlboro256.png"
+hash = "627ea0af3c4116c360b1ea5f8e809e8e96e2218566fa6df7661b5dea755f9dc4"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/medicine.png"
+hash = "403525f93e3938d2db75a7a8bf52756769065976affda6fe455dd3aa735b5c8c"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/morphine_co.png"
+hash = "d960a7efae2dc396ddb218c55fc4c4cf11922f86540cd5b4cab4c29d2ca553c1"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/ms2000.png"
+hash = "e6d316e6833028e188defb4de1e5d8fd1b102743bffd7e1066f9a02110eef9ec"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/promedol.png"
+hash = "9f0997175f4feb95b07c6f570537b9fca5fa4a6ef2524ca497b8c4ee52873e0f"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/psu.png"
+hash = "ebe5e05ff362e75fdf1cb96281bc50487cad5f226d57b47d1bcce08807b84ed6"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/radblocktablets_co.png"
+hash = "0ce7c6a446a9d3a3bcf4c6dd180f1d7c3485ac686f1bbdb09cb2e73d406f0506"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/sodacan_pipsi_co.png"
+hash = "4af8155a6c954c4b6d8dc723cba6d5bd8ab4459a6a0a343ef4f159459819bccf"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/sparkplug_box.png"
+hash = "558188bd4b3f0627d219251e6d58b23e69a04e5b5898fa698af40721d00f0a59"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/ssdc.png"
+hash = "8f7f0a396442b7c32577891811a5e14716fccfc1a4a1522cd54aff3e4e293201"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/tea.png"
+hash = "b104863ba86a85abbd23e735df06b50a5c744bce4d2cefba6e0a1be90f28354c"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/videocard.png"
+hash = "c49379a2842ef13ae948b6d9c70595650e96c5695f5b4252723441195f9322e2"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/00buck_box_co.png"
+hash = "718f7062a72c79259af91b9250e6091654f1eebc2975dfb0fdc80998b4dab390"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/308win_box_co.png"
+hash = "799f1502e27c6213450d9d59595c27646745b2eb98fef388b20a959084864f04"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/545x39box_co.png"
+hash = "a5918a7b507c223365f29f5c433c3fc616705b33bd103a329fa24e3f494b9049"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/556_20roundbox_co.png"
+hash = "6248a71d3c6d3a5f874870873fdff6117e19badcaa025d5a7dc0374255c13426"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/762x39_box_co.png"
+hash = "1b3928eaefd3a1c67e5aab33b7b5e31b12dbb78ed21b21951faa2a89d6e30630"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/9mm_25roundbox_co.png"
+hash = "009a53dfe3837cb14e93cbfe3cc0cfcdd52f1e6e3e25d46ad3c9007d11939a7a"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/bai_shi_ke_le_.png"
+hash = "6a9430625ddb99a18435119e63f53c4752f2e78960f152d30aeac61dcea55d99"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/bitcoin.png"
+hash = "b8184cd51c3414d236d0bbb57af37e8e3fa6ee7697ca008e2cadf31e02384f40"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/civilian_weapons_case.png"
+hash = "511bc53328a1ec3a0405a15833286562762879b972f4d501b87628374381748f"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/cpu.png"
+hash = "f2db505ecb9665b6bbe8d86c5c7c5b8d12d8a601105316aaf9a4e85288a64ef0"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/egg.png"
+hash = "3bd240e6c586fab8deefb870850c1ec44d7cc80f2af5a22e2118cb7e1e430f48"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/eslamp.png"
+hash = "4ac2ea9ab541353273756541a29cf02a089eebf073273c9b3fa493eff107bb7c"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/gphonex.png"
+hash = "3eccc871e5512b25c70e5432c375519f71425002bd7cac8c360f0aa92dbf5c67"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/grizzlyfirstaidkit_co.png"
+hash = "3283db63d822e4a6aa423e90d1b9da650c66ba5a6c2375ae70540ababdf27279"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/hdd.png"
+hash = "8f43ed3e6dc7749a4ab421bce7c0e762a8b7dc83d3beaab6179e7f877374722b"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/ibuprofen_bottle_co.png"
+hash = "bcf5b204187e46afb81b28ce78b8b8ad5e576f3084a2546bea5f5f6756a8bd4c"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/laptop.png"
+hash = "61928368808d78f081789496757dbff14bea716f659cbbdf807e7f51fa360664"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/lucky.png"
+hash = "f7b385594d64e8175c2d029d6062e593a1623c2bf3043c2914d81046c6ecb703"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/m20.png"
+hash = "214a4bf417cbe1c731423d1368f0e4af1d0d5aa2dfb28dfb5bf4327d9dc05d8d"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/marlboro256.png"
+hash = "627ea0af3c4116c360b1ea5f8e809e8e96e2218566fa6df7661b5dea755f9dc4"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/morphine_co.png"
+hash = "d960a7efae2dc396ddb218c55fc4c4cf11922f86540cd5b4cab4c29d2ca553c1"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/ms2000.png"
+hash = "e6d316e6833028e188defb4de1e5d8fd1b102743bffd7e1066f9a02110eef9ec"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/promedol.png"
+hash = "9f0997175f4feb95b07c6f570537b9fca5fa4a6ef2524ca497b8c4ee52873e0f"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/psu.png"
+hash = "ebe5e05ff362e75fdf1cb96281bc50487cad5f226d57b47d1bcce08807b84ed6"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/radblocktablets_co.png"
+hash = "0ce7c6a446a9d3a3bcf4c6dd180f1d7c3485ac686f1bbdb09cb2e73d406f0506"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/sparkplug_box.png"
+hash = "558188bd4b3f0627d219251e6d58b23e69a04e5b5898fa698af40721d00f0a59"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/ssdc.png"
+hash = "8f7f0a396442b7c32577891811a5e14716fccfc1a4a1522cd54aff3e4e293201"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/tea.png"
+hash = "b104863ba86a85abbd23e735df06b50a5c744bce4d2cefba6e0a1be90f28354c"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/item/videocard.png"
+hash = "c49379a2842ef13ae948b6d9c70595650e96c5695f5b4252723441195f9322e2"
