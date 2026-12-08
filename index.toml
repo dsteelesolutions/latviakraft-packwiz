@@ -9,10 +9,6 @@ file = "config/hundredyearswar/client_data/entity_skin_packs_client.json5"
 hash = "bad1e5ce8487102f62745d4082e31215daa8409f3042bb3117ae5cf24d93b713"
 
 [[files]]
-file = "config/pmmo-client.toml"
-hash = "e19aa39ad318c1598dd4bd7c2cf4c97a94aee3234003c028b46497d716a7c62e"
-
-[[files]]
 file = "config/savaru_inv/rules.json"
 hash = "8f0dab070da784a139190be90913bb4a9dbbe0ba8c2783e924b8ac6207e8f254"
 
@@ -369,21 +365,6 @@ hash = "acd1ab294ead7b3c7f3e8cce9bc6b2fb0924aa5a87f2002b6f64565046106f5d"
 metafile = true
 
 [[files]]
-file = "mods/pmmo-1-20-1-1-7-43.pw.toml"
-hash = "381a89f349e8deb050a189962a830f892e0d9a3a73bffc12a491d3d9328fdf30"
-metafile = true
-
-[[files]]
-file = "mods/pmmo-farmers-compat-2-1-0.pw.toml"
-hash = "0ea41b6fa34d14981f9d2257ab90745ad494ab9a8558d924a7fba9813fd44c23"
-metafile = true
-
-[[files]]
-file = "mods/pmmo-spellbooks-compat-1-20-1-1-0-8.pw.toml"
-hash = "af80b757f2c3f73c43a578a00bf13c55994369ee2b0951ca7733ba463c31a7c1"
-metafile = true
-
-[[files]]
 file = "mods/presence-footsteps-forge-1-0-0.pw.toml"
 hash = "8720e4076b3cce3c1a3412e84a4e0f6e8553f0094a1c62cad85d876bf78c1f70"
 metafile = true
@@ -431,6 +412,11 @@ metafile = true
 [[files]]
 file = "mods/shouldersurfing-forge-1-20-1-5-2-0.pw.toml"
 hash = "f157bc8f65f3e25a75a5ef03213e419e5c68e6fcf5153211f4adc46aaec06223"
+metafile = true
+
+[[files]]
+file = "mods/simple-voice-chat-forge-1-20-1-2-6-27.pw.toml"
+hash = "5b1ed206fc8294c9a09a9e44358b4ab54eb414989575e8ce12270d793ca62e27"
 metafile = true
 
 [[files]]
@@ -521,7 +507,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "1b8716c5d79de0229d55b451495e4b6f3bc1c37b6ea4e66b43a3d661489ee3bd"
+hash = "5bae723075e2cdf0790f95272dbc1d323ad64a261df9cbc69ccb09fe62a4f5b7"
 preserve = true
 
 [[files]]
