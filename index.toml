@@ -507,7 +507,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "5bae723075e2cdf0790f95272dbc1d323ad64a261df9cbc69ccb09fe62a4f5b7"
+hash = "6ac55745b1114d9e1ec3bf4211a15f4854b4f49700e221fa03dc6fd08ff240d2"
 preserve = true
 
 [[files]]
@@ -516,14 +516,26 @@ hash = "f40be4fc2d2fc4ea869b582708d070ca1c32aa25b67fae6fcedc9f9d8904841f"
 metafile = true
 
 [[files]]
-file = "resourcepacks/latviakraft-cruor-machines/assets/cruor/blood_types/machines.json"
-hash = "47eb938578d167fb6626cbe5132443c1537ce88442205c204564eb8f3e89749a"
-
-[[files]]
-file = "resourcepacks/latviakraft-cruor-machines/pack.mcmeta"
-hash = "f80d3ef0e478760aeecabcb7ea54ab1ee76c40d6b3c84c8617dfea22da333a79"
-
-[[files]]
 file = "servers.dat"
 hash = "b01f68eeb6c9c7ee3a905564d15dc15df4c3777d659c2389cc3203683b8872d8"
 preserve = true
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/pack.mcmeta"
+hash = "9b54771283aeaedcb47577f96fe617bd21908282f8212ea86562312529c1c5ce"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/cruor/blood_types/machines.json"
+hash = "47eb938578d167fb6626cbe5132443c1537ce88442205c204564eb8f3e89749a"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/police_weapon_case.png"
+hash = "8cccdfe18f9f824a9f139c5dad064cd8751850198b4f9744e23bfba87b7deafd"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/block/civilian_weapons_case.png"
+hash = "511bc53328a1ec3a0405a15833286562762879b972f4d501b87628374381748f"
+
+[[files]]
+file = "resourcepacks/latviakraft-polish/assets/tarkovdayz/textures/screens/output-onlinepngtools.png"
+hash = "3f8cbfcf66b4847ea6be98e0bb3dedc8dbff0652eb46e35590c4fc0e3039eef8"
