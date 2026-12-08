@@ -15,4 +15,4 @@ key_key.lk_tarkov.lean_left:key.keyboard.q
 key_key.lk_tarkov.lean_right:key.keyboard.e
 key_key.shouldersurfing.swap_shoulder:key.keyboard.unknown
 key_key.parcool.Dodge:key.keyboard.caps.lock
-resourcePacks:["vanilla","mod_resources","file/Default-Dark-Mode-1.20-2023.7.0.zip"]
+resourcePacks:["vanilla","mod_resources","file/Default-Dark-Mode-1.20-2023.7.0.zip","file/latviakraft-polish"]
