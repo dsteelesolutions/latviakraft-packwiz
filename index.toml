@@ -5,6 +5,10 @@ file = "config/cruor-client.toml"
 hash = "5674179c316eb03cf79efc5174de4036c932b826fb950f14f9d4e5eff55dd2a3"
 
 [[files]]
+file = "config/defaultoptions/keybindings.txt"
+hash = "bb12e22d0df8b376db2fd0579717942c87d4f9981d2294aa20301baf78164ab6"
+
+[[files]]
 file = "config/hundredyearswar/client_data/entity_skin_packs_client.json5"
 hash = "bad1e5ce8487102f62745d4082e31215daa8409f3042bb3117ae5cf24d93b713"
 
@@ -104,6 +108,11 @@ metafile = true
 [[files]]
 file = "mods/curios-forge-5-14-1-1-20-1.pw.toml"
 hash = "b25e2a15de487eeac4db8fa3179254a71ab148f5d29fef3d26ad11beda154633"
+metafile = true
+
+[[files]]
+file = "mods/default-options.pw.toml"
+hash = "6311134242af3f639923e825caea40821c7e7ee7caadf4105234f5d7fa44ec8b"
 metafile = true
 
 [[files]]
@@ -507,7 +516,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "5bae723075e2cdf0790f95272dbc1d323ad64a261df9cbc69ccb09fe62a4f5b7"
+hash = "4372b367cb5a8dfbc158d8f6f19d7724d7d8fb2572ea4ef3d7b70eff141bf96b"
 preserve = true
 
 [[files]]
