@@ -1,3 +1,4 @@
+version:3465
 resourcePacks:["vanilla","mod_resources","file/Default-Dark-Mode-1.20-2023.7.0.zip"]
 key_key.ftbteams.open_gui:key.keyboard.t:CONTROL
 key_key.irons_spellbooks.spell_wheel_toggle:key.keyboard.y:CONTROL
